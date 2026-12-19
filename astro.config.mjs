@@ -10,7 +10,7 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://saspal02.github.io",
+  site: "https://saswatpal.github.io",
   integrations: [react(), mdx(), sitemap()],
   vite: {
     plugins: [tailwindcss()],

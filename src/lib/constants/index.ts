@@ -21,7 +21,7 @@ export const SOCIAL_LINKS = [
   {
     name: "Github",
     icon: GithubIcon,
-    url: "https://github.com/saspal02",
+    url: "https://github.com/saswatpal",
   },
   {
     name: "Linkedin",

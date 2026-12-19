@@ -8,7 +8,7 @@ This is a sleek, modern, and highly customizable portfolio template built using 
 
 ## Live
 
-The portfolio is deployed at [saspal02.github.io](https://saspal02.github.io).
+The portfolio is deployed at [saswatpal.github.io](https://saswatpal.github.io).
 
 ## Features
 
