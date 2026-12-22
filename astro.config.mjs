@@ -11,6 +11,9 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   site: "https://saswatpal.github.io",
+  redirects: {
+    "/projects/paygrid": "/projects/razorpay",
+  },
   integrations: [react(), mdx(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
