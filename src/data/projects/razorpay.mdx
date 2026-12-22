@@ -1,7 +1,7 @@
 ---
-name: 💳 Paygrid
+name: 💳 Razorpay
 type: core
-sourceCode: https://github.com/saswatpal/Paygrid
+sourceCode: https://github.com/saswatpal/razorpay
 technologies:
   - Java
   - Spring Boot
@@ -15,20 +15,20 @@ technologies:
   - Grafana
   - Zipkin
 
-description: A distributed payment gateway built with Spring Boot microservices, Kubernetes, secure payment processing, and end-to-end observability.
+description: A distributed payment gateway built with Spring Cloud microservices, Kubernetes, secure payment processing, and end-to-end observability.
 ---
 
-# 💳 Paygrid - distributed payment gateway
+# 💳 Distributed payment gateway like(Razorpay/stripe)
 
 ## Project Manifesto
 
 ### Introduction
 
-PayGrid is a Razorpay-style payment gateway built with Spring Cloud microservices. Merchants sign up, log in, create scoped API keys, and accept payments through a single gateway API with idempotency, rate limiting, and PCI-safe card tokenization built in.
+Razorpay is a payment gateway built with Spring Cloud microservices. Merchants sign up, log in, create scoped API keys, and accept payments through a single gateway API with idempotency, rate limiting, and PCI-safe card tokenization built in.
 
 The payment flow is correct, idempotent, and distributed — order → payment → async bank resolution → settlement → webhook delivery — using the same consistency patterns (transactional outbox, distributed locking, idempotency keys) that production fintech systems depend on.
 
-PayGrid is actually deployed on Kubernetes: six services and three stateful data stores, all defined as real Deployment, StatefulSet, Service, ConfigMap, and Secret manifests that have been applied, restarted, scaled, and debugged against a live cluster. Moving to a hosted cloud changes which managed services back the stateful components — not whether the platform is deployed.
+Razorpay is actually deployed on Kubernetes: six services and three stateful data stores, all defined as real Deployment, StatefulSet, Service, ConfigMap, and Secret manifests that have been applied, restarted, scaled, and debugged against a live cluster. Moving to a hosted cloud changes which managed services back the stateful components — not whether the platform is deployed.
 
 An observability stack is fully wired in: Prometheus scrapes every service, a custom Grafana dashboard tracks per-service CPU and memory, and Zipkin traces requests end to end.
 
@@ -65,4 +65,4 @@ An observability stack is fully wired in: Prometheus scrapes every service, a cu
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/saswatpal/Paygrid)
+- [GitHub Repository](https://github.com/saswatpal/razorpay)
