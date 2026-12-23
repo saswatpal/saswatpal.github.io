@@ -1,6 +1,6 @@
 # Minimalistic Portfolio Website
 
-![Screenshot](./public/screenshot-dark.png)
+![Saswat Pal's portfolio screenshot](./public/screenshot-dark.png)
 
 ## Overview
 
